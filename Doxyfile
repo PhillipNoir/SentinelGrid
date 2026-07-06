@@ -1,0 +1,26 @@
+PROJECT_NAME           = "SentinelGrid"
+PROJECT_BRIEF          = "Autonomous UAV Surveillance Simulator"
+OUTPUT_DIRECTORY       = docs
+
+USE_MDFILE_AS_MAINPAGE = README.md
+INPUT                  = include/ src/ README.md
+
+RECURSIVE              = YES
+
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+HAVE_DOT               = YES
+
+UML_LOOK               = YES
+UML_LIMIT_NUM_FIELDS   = 50
+TEMPLATE_RELATIONS     = YES
+
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+CLASS_GRAPH            = YES
+DIRECTORY_GRAPH        = YES
+
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
