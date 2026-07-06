@@ -1,0 +1,5 @@
+<map id="SentinelGrid::IncidentManager::update" name="SentinelGrid::IncidentManager::update">
+<area shape="rect" id="Node000001" title="Advances the simulation state for the active incident." alt="" coords="5,5,224,45"/>
+<area shape="rect" id="Node000002" href="$classSentinelGrid_1_1IncidentManager.html#a1e0ce9266cef6e4b7aed95e3cd955880" title="Spawns a new incident at a random valid coordinate in the grid." alt="" coords="272,5,491,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,23,258,23,258,28,224,28"/>
+</map>

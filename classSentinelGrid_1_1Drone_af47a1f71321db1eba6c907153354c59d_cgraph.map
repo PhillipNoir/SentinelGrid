@@ -1,0 +1,7 @@
+<map id="SentinelGrid::Drone::getVisibleSectors" name="SentinelGrid::Drone::getVisibleSectors">
+<area shape="rect" id="Node000001" title="Calculates the drone&#39;s current 360&#45;degree Field of View." alt="" coords="5,5,155,45"/>
+<area shape="rect" id="Node000002" href="$classSentinelGrid_1_1Grid.html#a98645950e433da6bc1fae68d868fe831" title="Retrieves all valid adjacent coordinates (horizontal, vertical, and diagonal)." alt="" coords="203,5,340,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,23,189,23,189,28,155,28"/>
+<area shape="rect" id="Node000003" href="$classSentinelGrid_1_1Grid.html#a84f4c0080acf4f13b96c32e713023236" title="Validates if a given coordinate is strictly within the grid boundaries." alt="" coords="388,5,525,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="340,23,374,23,374,28,340,28"/>
+</map>

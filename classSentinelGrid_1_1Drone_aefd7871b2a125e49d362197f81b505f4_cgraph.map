@@ -1,0 +1,5 @@
+<map id="SentinelGrid::Drone::Drone" name="SentinelGrid::Drone::Drone">
+<area shape="rect" id="Node000001" title="Constructs a drone with a unique identifier and deployment coordinate." alt="" coords="5,5,155,45"/>
+<area shape="rect" id="Node000002" href="$classSentinelGrid_1_1Grid.html#a84f4c0080acf4f13b96c32e713023236" title="Validates if a given coordinate is strictly within the grid boundaries." alt="" coords="203,5,340,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,23,189,23,189,28,155,28"/>
+</map>

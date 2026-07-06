@@ -1,0 +1,17 @@
+<map id="SentinelGrid::Grid::isValid" name="SentinelGrid::Grid::isValid">
+<area shape="rect" id="Node000001" title="Validates if a given coordinate is strictly within the grid boundaries." alt="" coords="533,101,671,141"/>
+<area shape="rect" id="Node000002" href="$classSentinelGrid_1_1Drone.html#aefd7871b2a125e49d362197f81b505f4" title="Constructs a drone with a unique identifier and deployment coordinate." alt="" coords="336,5,485,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="553,97,484,60,459,48,461,43,487,55,556,92"/>
+<area shape="rect" id="Node000003" href="$classSentinelGrid_1_1Grid.html#a98645950e433da6bc1fae68d868fe831" title="Retrieves all valid adjacent coordinates (horizontal, vertical, and diagonal)." alt="" coords="342,69,479,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="519,110,479,103,480,98,520,105"/>
+<area shape="rect" id="Node000005" href="$classSentinelGrid_1_1Grid.html#aea3ffad097396f32afaa0024fe650bfe" title="Retrieves a reference to the sector at the specified coordinate." alt="" coords="342,133,479,173"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="520,138,480,144,479,139,519,132"/>
+<area shape="rect" id="Node000008" href="$classSentinelGrid_1_1Grid.html#abaeab62036e0eb72903e22ec73f0897c" title="Retrieves a constant reference to the sector at the specified coordinate." alt="" coords="342,197,479,237"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="556,151,487,188,461,200,459,195,484,183,553,146"/>
+<area shape="rect" id="Node000004" href="$classSentinelGrid_1_1Drone.html#af47a1f71321db1eba6c907153354c59d" title="Calculates the drone&#39;s current 360&#45;degree Field of View." alt="" coords="123,69,273,109"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="328,92,273,92,273,87,328,87"/>
+<area shape="rect" id="Node000006" href="$classSentinelGrid_1_1SimulationEngine.html#ac4f852cd0a5d9354eb8d5ac6731f89ce" title="Executes the simulation loop until all drones deplete their battery." alt="" coords="108,133,288,173"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="328,156,288,156,288,151,328,151"/>
+<area shape="rect" id="Node000007" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,141,60,166"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="94,156,60,156,60,151,94,151"/>
+</map>

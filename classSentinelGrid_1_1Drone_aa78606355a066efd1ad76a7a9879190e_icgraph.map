@@ -1,0 +1,5 @@
+<map id="SentinelGrid::Drone::move" name="SentinelGrid::Drone::move">
+<area shape="rect" id="Node000001" title="Executes a movement to a new coordinate, draining the corresponding battery." alt="" coords="269,5,419,45"/>
+<area shape="rect" id="Node000002" href="$classSentinelGrid_1_1SimulationEngine.html#a4b83fd8c36064696057bff0bf881a91e" title="Executes Dijkstra&#39;s algorithm to find the optimal path from the closest drone to the incident,..." alt="" coords="5,5,221,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="256,28,222,28,222,23,256,23"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="SentinelGrid::Drone" name="SentinelGrid::Drone">
+<area shape="rect" id="Node000001" title="Represents an autonomous UAV unit within the simulation." alt="" coords="16,153,168,439"/>
+<area shape="rect" id="Node000002" href="$structSentinelGrid_1_1Coordinate.html" title="Represents a 2D spatial coordinate within the grid." alt="" coords="5,5,179,91"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,91,95,137,89,137,89,91"/>
+</map>

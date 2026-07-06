@@ -1,0 +1,18 @@
+<map id="include/IncidentManager.hpp" name="include/IncidentManager.hpp">
+<area shape="rect" id="Node000001" title="Class for the incident manager." alt="" coords="269,5,478,31"/>
+<area shape="rect" id="Node000002" href="$Grid_8hpp.html" title="Class and structs for the grid structure." alt="" coords="228,79,305,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="358,33,297,73,294,69,355,28"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="368,152,443,177"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="379,31,402,138,397,139,373,32"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="411,79,483,104"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="387,29,427,67,423,71,384,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,152,61,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="230,107,76,153,74,148,228,101"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="86,152,165,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="245,106,162,148,159,143,243,102"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="189,152,256,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="262,106,239,142,235,139,257,103"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="290,102,372,143,369,148,288,106"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="281,152,343,177"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="276,103,300,139,295,142,272,106"/>
+</map>

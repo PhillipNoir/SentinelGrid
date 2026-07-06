@@ -1,0 +1,11 @@
+<map id="SentinelGrid::SimulationEngine::run" name="SentinelGrid::SimulationEngine::run">
+<area shape="rect" id="Node000001" title="Executes the simulation loop until all drones deplete their battery." alt="" coords="5,69,185,109"/>
+<area shape="rect" id="Node000002" href="$classSentinelGrid_1_1Grid.html#aea3ffad097396f32afaa0024fe650bfe" title="Retrieves a reference to the sector at the specified coordinate." alt="" coords="255,37,392,77"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,74,241,66,241,71,186,79"/>
+<area shape="rect" id="Node000005" href="$classSentinelGrid_1_1SimulationEngine.html#ab658ec84957af207d8e4355ac6469790" title="Advances the simulation state by one discrete step." alt="" coords="233,101,413,141"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="186,99,220,104,220,109,185,105"/>
+<area shape="rect" id="Node000003" href="$classSentinelGrid_1_1Grid.html#ac3ebf6311b15f916dc104d236abd450c" title="Converts a 2D coordinate into a flat 1D array index." alt="" coords="461,5,599,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="392,44,447,35,448,41,392,49"/>
+<area shape="rect" id="Node000004" href="$classSentinelGrid_1_1Grid.html#a84f4c0080acf4f13b96c32e713023236" title="Validates if a given coordinate is strictly within the grid boundaries." alt="" coords="461,69,599,109"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="392,65,448,74,447,79,392,71"/>
+</map>

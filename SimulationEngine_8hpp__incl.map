@@ -1,0 +1,31 @@
+<map id="include/SimulationEngine.hpp" name="include/SimulationEngine.hpp">
+<area shape="rect" id="Node000001" title="Class for the simulation engine." alt="" coords="205,5,419,31"/>
+<area shape="rect" id="Node000002" href="$Grid_8hpp.html" title="Class and structs for the grid structure." alt="" coords="261,152,339,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="314,31,305,139,299,138,308,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,225,61,251"/>
+<area shape="poly" id="edge11_Node000001_Node000003" title=" " alt="" coords="205,29,143,47,114,61,89,81,65,111,50,146,41,182,37,212,32,211,36,181,45,145,61,108,85,77,111,57,141,42,204,24"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="353,225,420,251"/>
+<area shape="poly" id="edge13_Node000001_Node000005" title=" " alt="" coords="319,30,381,211,376,213,313,32"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="91,225,165,251"/>
+<area shape="poly" id="edge14_Node000001_Node000006" title=" " alt="" coords="239,33,157,53,125,66,105,80,96,95,92,112,93,148,103,182,117,212,112,214,98,184,88,148,87,111,91,93,101,77,122,61,156,48,237,28"/>
+<area shape="rect" id="Node000008" href="$IncidentManager_8hpp.html" title="Class for the incident manager." alt="" coords="115,79,274,104"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="295,33,227,74,224,69,292,28"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="400,79,467,104"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="333,28,403,69,401,74,330,33"/>
+<area shape="rect" id="Node000011" href="$Drone_8hpp.html" title="Class for the drone." alt="" coords="491,79,581,104"/>
+<area shape="poly" id="edge15_Node000001_Node000011" title=" " alt="" coords="349,28,488,72,486,77,347,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="262,179,76,228,74,223,261,174"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="250,225,329,251"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="301,178,296,212,290,211,296,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="316,175,364,214,360,219,312,179"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="273,180,170,222,168,218,271,175"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="450,225,513,251"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="330,175,440,218,438,223,328,180"/>
+<area shape="poly" id="edge8_Node000008_Node000002" title=" " alt="" coords="213,102,273,142,270,147,210,106"/>
+<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="187,106,156,153,144,184,136,213,131,211,139,182,151,151,183,103"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="165,152,237,177"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="198,104,202,138,196,139,193,105"/>
+<area shape="poly" id="edge16_Node000011_Node000002" title=" " alt="" coords="499,107,352,151,351,145,497,101"/>
+<area shape="poly" id="edge17_Node000011_Node000005" title=" " alt="" coords="526,106,410,218,406,214,522,103"/>
+<area shape="poly" id="edge18_Node000011_Node000007" title=" " alt="" coords="534,105,493,213,488,212,529,104"/>
+</map>

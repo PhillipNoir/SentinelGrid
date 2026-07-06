@@ -1,0 +1,12 @@
+<map id="SentinelGrid::SimulationEngine" name="SentinelGrid::SimulationEngine">
+<area shape="rect" id="Node000001" title="The core orchestrator for the UAV surveillance simulation." alt="" coords="345,441,527,661"/>
+<area shape="rect" id="Node000002" href="$structSentinelGrid_1_1Coordinate.html" title="Represents a 2D spatial coordinate within the grid." alt="" coords="5,5,179,91"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,92,64,152,54,226,53,266,58,305,68,342,85,377,107,407,134,433,164,456,196,476,264,507,330,527,329,533,262,512,194,481,161,461,130,437,103,411,80,380,63,344,53,306,48,266,48,226,59,151,75,90"/>
+<area shape="rect" id="Node000004" href="$classSentinelGrid_1_1IncidentManager.html" title="Manages the lifecycle and randomized spawning of incidents within the grid." alt="" coords="204,153,415,379"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="136,89,194,147,190,151,132,93"/>
+<area shape="rect" id="Node000003" href="$classSentinelGrid_1_1Grid.html" title="Manages the 4x4 campus area using a flat 1D memory layout." alt="" coords="438,153,567,379"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="479,380,468,426,463,424,474,378"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="347,378,362,416,367,425,362,428,358,418,342,380"/>
+<area shape="rect" id="Node000005" href="$structSentinelGrid_1_1SimulationMetrics.html" title="Aggregates the exact performance metrics required for benchmarking." alt="" coords="591,176,777,356"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="608,358,539,436,535,433,604,355"/>
+</map>

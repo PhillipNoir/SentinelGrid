@@ -1,0 +1,3 @@
+<map id="SentinelGrid::Grid" name="SentinelGrid::Grid">
+<area shape="rect" id="Node000001" title="Manages the 4x4 campus area using a flat 1D memory layout." alt="" coords="5,5,135,231"/>
+</map>

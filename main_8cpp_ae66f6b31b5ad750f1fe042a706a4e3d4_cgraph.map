@@ -1,0 +1,15 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,106,60,131"/>
+<area shape="rect" id="Node000002" href="$classSentinelGrid_1_1SimulationEngine.html#ac4f852cd0a5d9354eb8d5ac6731f89ce" title="Executes the simulation loop until all drones deplete their battery." alt="" coords="108,69,288,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="60,111,94,105,95,110,61,117"/>
+<area shape="rect" id="Node000007" href="$main_8cpp.html#a3611d6d3a7ebe89b4cc1dca0cc3a9401" title=" " alt="" coords="134,134,262,159"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="61,121,121,131,120,136,60,126"/>
+<area shape="rect" id="Node000003" href="$classSentinelGrid_1_1Grid.html#aea3ffad097396f32afaa0024fe650bfe" title="Retrieves a reference to the sector at the specified coordinate." alt="" coords="357,37,495,77"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="288,74,343,66,344,71,289,79"/>
+<area shape="rect" id="Node000006" href="$classSentinelGrid_1_1SimulationEngine.html#ab658ec84957af207d8e4355ac6469790" title="Advances the simulation state by one discrete step." alt="" coords="336,101,516,141"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="289,99,323,104,322,109,288,105"/>
+<area shape="rect" id="Node000004" href="$classSentinelGrid_1_1Grid.html#ac3ebf6311b15f916dc104d236abd450c" title="Converts a 2D coordinate into a flat 1D array index." alt="" coords="564,5,701,45"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="494,44,550,35,551,41,495,49"/>
+<area shape="rect" id="Node000005" href="$classSentinelGrid_1_1Grid.html#a84f4c0080acf4f13b96c32e713023236" title="Validates if a given coordinate is strictly within the grid boundaries." alt="" coords="564,69,701,109"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="495,65,551,74,550,79,494,71"/>
+</map>

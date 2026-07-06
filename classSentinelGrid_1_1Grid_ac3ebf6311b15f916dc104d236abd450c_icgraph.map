@@ -1,0 +1,13 @@
+<map id="SentinelGrid::Grid::getIndex" name="SentinelGrid::Grid::getIndex">
+<area shape="rect" id="Node000001" title="Converts a 2D coordinate into a flat 1D array index." alt="" coords="521,69,659,109"/>
+<area shape="rect" id="Node000002" href="$classSentinelGrid_1_1Grid.html#aea3ffad097396f32afaa0024fe650bfe" title="Retrieves a reference to the sector at the specified coordinate." alt="" coords="336,5,473,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="517,67,462,48,464,43,519,62"/>
+<area shape="rect" id="Node000005" href="$classSentinelGrid_1_1Grid.html#abaeab62036e0eb72903e22ec73f0897c" title="Retrieves a constant reference to the sector at the specified coordinate." alt="" coords="336,69,473,109"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="508,92,474,92,474,87,508,87"/>
+<area shape="rect" id="Node000006" href="$classSentinelGrid_1_1Grid.html#aa1bc6b8b0dad2d36dd60fcc68fc75fd8" title="Constructs a new Grid, initializing all 16 sectors." alt="" coords="336,133,473,173"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="519,116,464,136,462,131,517,111"/>
+<area shape="rect" id="Node000003" href="$classSentinelGrid_1_1SimulationEngine.html#ac4f852cd0a5d9354eb8d5ac6731f89ce" title="Executes the simulation loop until all drones deplete their battery." alt="" coords="108,5,288,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="322,28,288,28,288,23,322,23"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,13,60,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="94,28,60,28,60,23,94,23"/>
+</map>
